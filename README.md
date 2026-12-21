@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%">
+  <img src="97253941a874955f10c180764759d2cd.gif" width="100%">
 </p>
 
 ## Introduction
