@@ -29,3 +29,7 @@
 <p align="center">
   <img src="35b6570c69c7b0b8ca1d3014a44b2ea5.gif" width="100%">
 </p>
+
+## looking for friends
+
+ᴘʟᴇᴀsᴇ sɪᴛ ᴡɪᴛʜ ᴍᴇ ᴏɴ ᴘᴏɴʏᴛᴏᴡɴ.. ɪᴍ sᴏ ʟᴏɴᴇʟʏ 
